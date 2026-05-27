@@ -21,5 +21,5 @@
 | Hybrid Auth System (PPP) | Arduino · C/C++ · RFID · MySQL | ✅ Done |
 
 ## 📫 Contact
-- LinkedIn: [linkedin.com/in/amir-cherif](https://linkedin.com/in/amir-cherif)
-- Email: amircherif45@gmail.com
+- LinkedIn: [linkedin.com/in/amir-cherif](https://linkedin.com/in/amir-cherif-)
+- Email: amir.cherif@insat.ucar.tn
